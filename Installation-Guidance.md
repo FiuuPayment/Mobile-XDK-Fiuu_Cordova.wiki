@@ -1,5 +1,10 @@
 ## Installation
 
+#### Add platforms
+    
+    cordova platforms add android@latest
+    cordova platforms add ios@latest
+
 #### Android
 
     cordova plugin add fiuuxdk-cordova-plugin
@@ -7,7 +12,7 @@
 #### iOS
 
     cordova plugin add fiuuxdk-cordova-plugin \
-    --variable SWIFTVERSION=5.0 \
+    --variable SWIFTVERSION=7.0 \
     --variable IOS.USESWIFT=true \
     --variable PODS_USE_FRAMEWORKS=true
 
@@ -87,7 +92,7 @@
         'mp_country' : 'MY',  
         
         // Optional String.
-        'mp_channel' : '', // Use 'multi' for all available channels option. For individual channel seletion, please refer to https://github.com/RazerMS/rms-mobile-xdk-examples/blob/master/channel_list.tsv.
+        'mp_channel' : '', // Use 'multi' for all available channels option. For individual channel seletion, please refer to https://github.com/FiuuPayment/fiuu-mobile-xdk-examples/blob/master/channel_list.tsv.
         'mp_bill_description' : '',
         'mp_bill_name' : '',
         'mp_bill_email' : '',
@@ -96,7 +101,7 @@
         'mp_editing_enabled' : false, // Option to allow billing information editing.
         
         // Optional, but required payment values. User input will be required when values not passed.
-        'mp_channel' : 'multi', // Use 'multi' for all available channels option. For individual channel seletion, please refer to https://github.com/RazerMS/rms-mobile-xdk-examples/blob/master/channel_list.tsv.
+        'mp_channel' : 'multi', // Use 'multi' for all available channels option. For individual channel seletion, please refer to https://github.com/FiuuPayment/fiuu-mobile-xdk-examples/blob/master/channel_list.tsv.
         'mp_bill_description' : 'billdesc',
         'mp_bill_name' : 'billname',
         'mp_bill_email' : 'email@domain.com',
@@ -123,7 +128,7 @@
         // Optional, use 'Receipt' for Cash channels, and 'Status' for transaction status query.
         'mp_request_type': '',
 
-        // Optional, use this to customize the UI theme for the payment info screen, the original XDK custom.css file can be obtained at https://github.com/RazerMS/rms-mobile-xdk-examples/blob/master/custom.css.
+        // Optional, use this to customize the UI theme for the payment info screen, the original XDK custom.css file can be obtained at https://github.com/FiuuPayment/fiuu-mobile-xdk-examples/blob/master/custom.css.
         'mp_custom_css_url': '',
 
         // Optional, set the token id to nominate a preferred token as the default selection, set "new" to allow new card only.
